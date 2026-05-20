@@ -1,0 +1,161 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light;
+  --background: #f5f6f2;
+  --foreground: #172026;
+  --muted: #667085;
+  --panel: #ffffff;
+  --panel-soft: #fbfcf8;
+  --line: #dfe4dc;
+  --line-strong: #cbd5c8;
+  --accent: #0f766e;
+  --accent-strong: #115e59;
+  --accent-soft: #e6f4f1;
+  --accent-contrast: #ffffff;
+  --hover: #f0f3ed;
+  --danger: #b42318;
+  --danger-soft: #fff1f3;
+  --success: #166534;
+  --success-soft: #edfdf4;
+  --warning: #b54708;
+  --warning-soft: #fff7e6;
+  --shadow-soft: 0 1px 2px rgba(15, 23, 42, 0.05), 0 8px 24px rgba(15, 23, 42, 0.06);
+}
+
+.dark {
+  color-scheme: dark;
+  --background: #111512;
+  --foreground: #eef2ea;
+  --muted: #a5ad9f;
+  --panel: #181e1a;
+  --panel-soft: #202820;
+  --line: #2b342c;
+  --line-strong: #3a463b;
+  --accent: #2dd4bf;
+  --accent-strong: #5eead4;
+  --accent-soft: #143a35;
+  --accent-contrast: #06221f;
+  --hover: #222a23;
+  --danger: #fda4af;
+  --danger-soft: #3b1820;
+  --success: #86efac;
+  --success-soft: #16351f;
+  --warning: #fbbf24;
+  --warning-soft: #3a2a12;
+  --shadow-soft: 0 1px 2px rgba(0, 0, 0, 0.35), 0 14px 32px rgba(0, 0, 0, 0.24);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+  text-rendering: optimizeLegibility;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+::selection {
+  background: var(--accent-soft);
+}
+
+.focus-ring {
+  outline: 2px solid transparent;
+  outline-offset: 2px;
+}
+
+.focus-ring:focus-visible {
+  outline-color: var(--accent);
+}
+
+.card-surface {
+  border: 1px solid var(--line);
+  background: var(--panel);
+  box-shadow: var(--shadow-soft);
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 999px;
+  border-width: 1px;
+  padding: 0.25rem 0.65rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  line-height: 1rem;
+}
+
+.badge-blue {
+  border-color: #bcd7f4;
+  background: #eef6ff;
+  color: #175cd3;
+}
+
+.badge-indigo {
+  border-color: #c7d7fe;
+  background: #eef2ff;
+  color: #3538cd;
+}
+
+.badge-warning {
+  border-color: #f8d89b;
+  background: var(--warning-soft);
+  color: var(--warning);
+}
+
+.badge-success {
+  border-color: #b7e4c7;
+  background: var(--success-soft);
+  color: var(--success);
+}
+
+.badge-muted {
+  border-color: var(--line-strong);
+  background: var(--panel-soft);
+  color: var(--muted);
+}
+
+.badge-danger {
+  border-color: #f5c2c7;
+  background: var(--danger-soft);
+  color: var(--danger);
+}
+
+.dark .badge-blue {
+  border-color: #1d4f80;
+  background: #122b42;
+  color: #93c5fd;
+}
+
+.dark .badge-indigo {
+  border-color: #3730a3;
+  background: #20204a;
+  color: #c4b5fd;
+}
+
+.dark .badge-warning {
+  border-color: #724d14;
+}
+
+.dark .badge-success {
+  border-color: #1f5d32;
+}
+
+.dark .badge-danger {
+  border-color: #7f1d2d;
+}

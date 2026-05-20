@@ -1,0 +1,20 @@
+services:
+  postgres:
+    image: postgres:17-alpine
+    container_name: shopreply-postgres
+    environment:
+      POSTGRES_DB: shopreply_crm
+      POSTGRES_USER: shopreply
+      POSTGRES_PASSWORD: shopreply
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U shopreply -d shopreply_crm"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  postgres_data:
